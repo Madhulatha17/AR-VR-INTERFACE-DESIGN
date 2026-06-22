@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AR/VR Interface Design</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="vr-container">
+
+    <div class="top-bar">
+        <h2>Virtual Museum</h2>
+    </div>
+
+    <div class="center-view">
+        <div class="artifact-card">
+            <h3>Ancient Sculpture</h3>
+            <p>Interactive 3D Artifact</p>
+            <button onclick="showInfo()">View Details</button>
+        </div>
+    </div>
+
+    <div class="controls">
+
+        <button>⬅ Move Left</button>
+        <button>➡ Move Right</button>
+        <button>🔍 Zoom</button>
+        <button>🎤 Voice</button>
+
+    </div>
+
+    <div id="infoPanel" class="info-panel">
+        <h3>Artifact Information</h3>
+        <p>
+            This sculpture dates back over 1000 years and
+            demonstrates advanced craftsmanship.
+        </p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
